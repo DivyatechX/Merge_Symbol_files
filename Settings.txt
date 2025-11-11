@@ -1,0 +1,4 @@
+LocationFrom=c:\\Users\\Dev\\OneDrive\\Desktop\\SymbolFiles
+LocationTo=c:\\Users\\Dev\\OneDrive\\Desktop\\MergedFile
+threads=3
+n=3
